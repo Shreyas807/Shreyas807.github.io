@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shreyas Manjunatha | Portfolio</title>
+<style>
+:root{color-scheme:dark;--bg:#0f141b;--panel:#171e28;--text:#e6ebf2;--muted:#9aa7b8;--line:#2a3442;--accent:#8fb8ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:17px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
+main,header,footer{max-width:700px;margin:0 auto;padding:0 22px}
+a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+nav{display:flex;gap:22px;padding:24px 0;font-size:15px}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--text)}
+h1{font-size:clamp(2.2rem,9vw,3.6rem);line-height:1.1;letter-spacing:-.03em;margin:56px 0 14px}
+.goal{display:inline-block;margin:0 0 16px;padding:7px 12px;border:1px solid #3b5273;border-radius:8px;background:#192638;color:#cfe0ff;font-size:15px;font-weight:600;line-height:1.5}
+.sub{color:var(--muted);max-width:34em}
+section{padding:44px 0;border-top:1px solid var(--line);margin-top:44px}
+section+section{margin-top:0}
+h2{font-size:1.35rem;margin-bottom:18px}
+p+p{margin-top:14px}
+article{background:var(--panel);border-radius:10px;padding:20px 22px;margin-bottom:14px}
+h3{font-size:1.05rem}
+article p{color:var(--muted);margin:6px 0}
+code{font-size:.9em;color:var(--text)}
+.links{display:flex;flex-wrap:wrap;gap:18px;font-size:15px}
+ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+li{border:1px solid var(--line);border-radius:6px;padding:4px 14px}
+footer{color:var(--muted);font-size:14px;padding-bottom:36px}
+</style>
+</head>
+<body>
+<header>
+  <nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <h1>Shreyas Manjunatha</h1>
+  <p class="goal">My goal: Strengthen my data structures and algorithms skills and land a good job.</p>
+  <p class="sub">3rd semester Computer Science and Engineering student at REVA University, Bengaluru.</p>
+</header>
+<main>
+  <section id="about">
+    <h2>About</h2>
+    <p>I’m a development team member with GDG on Campus REVA University. I’m working on my problem-solving skills in C and Python, and I keep my work on GitHub.</p>
+    <p>My goal is to get better at data structures and algorithms and land a good job.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <article>
+      <h3>Hello World</h3>
+      <p>A simple Hello World repository.</p>
+      <div class="links"><a href="https://github.com/Shreyas807/hello-world">View repository</a></div>
+    </article>
+    <article>
+      <h3>Pair programming</h3>
+      <p>I did this activity with my partner, Shafia.</p>
+    </article>
+    <article>
+      <h3>LeetCode solutions</h3>
+      <p>8 problems solved in C. I learned that <code>left + (right - left) / 2</code> avoids integer overflow in binary search.</p>
+      <div class="links"><a href="https://github.com/Shreyas807/leetcode-solutions">View repository</a></div>
+    </article>
+    <article>
+      <h3>HackerRank portfolio</h3>
+      <p>5 problems solved in Python, and a 3-star Problem Solving badge.</p>
+      <div class="links">
+        <a href="https://github.com/Shreyas807/HackerRank-3rdSem-Portfolio">View repository</a>
+        <a href="https://www.hackerrank.com/profile/shreyasmanjunat4">HackerRank profile</a>
+      </div>
+    </article>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul><li>C</li><li>Python</li><li>Git and GitHub</li><li>Problem solving</li></ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><a href="https://www.linkedin.com/in/shreyas-manjunatha-14a035385/">Connect on LinkedIn</a></p>
+    <p><a href="mailto:shreyasmanjunatha0@gmail.com">shreyasmanjunatha0@gmail.com</a></p>
+  </section>
+</main>
+<footer>Shreyas Manjunatha</footer>
+</body>
+</html>
